@@ -1,0 +1,14 @@
+# Compiled Java files
+out/
+bin/
+*.class
+*.jar
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.log~
